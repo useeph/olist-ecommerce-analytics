@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: olist-postgres
+    environment:
+      POSTGRES_USER: ${PGUSER:-olist}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-olist}
+      POSTGRES_DB: ${PGDATABASE:-olist}
+    ports:
+      - "${PGPORT:-55433}:5432"
+    volumes:
+      - olist_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-olist} -d ${PGDATABASE:-olist}"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+volumes:
+  olist_pgdata:

@@ -1,0 +1,2 @@
+total_orders,total_customers,total_revenue,item_revenue,freight_revenue,avg_order_value,first_order_date,last_order_date,repeat_customers,pct_customers_repeat
+98199,94983,15740216.93,13494400.74,2245816.19,160.29,2016-09-04,2018-09-03,2887,3.04

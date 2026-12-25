@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+!data/.gitkeep
+.env
+*.pbix
+.ipynb_checkpoints/
+outputs/rfm_customers.csv
