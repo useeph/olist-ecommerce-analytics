@@ -1,0 +1,12 @@
+metric,value,note
+revenue_jan_aug_2017,3575074.8,"BRL, valid orders"
+revenue_jan_aug_2018,8595671.27,"BRL, valid orders"
+revenue_growth_jan_aug_yoy_pct,140.43,"2018 vs 2017, same months"
+revenue_2017_full_year,7092725.37,BRL
+peak_month_revenue,1173387.01,peak month 2017-11
+weighted_month1_retention_pct,0.483,"cohorts 2017-01..2018-07 (19 cohorts), weighted by cohort size"
+top3_categories_revenue_share_pct,25.26,"health_beauty, watches_gifts, bed_bath_table"
+top10_categories_revenue_share_pct,62.34,of 74 categories
+top_state_revenue_share_pct,37.36,SP
+top3_states_revenue_share_pct,62.51,"SP, RJ, MG"
+highest_state_late_delivery_pct,21.41,AL
